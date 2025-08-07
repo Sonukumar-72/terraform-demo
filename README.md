@@ -17,14 +17,21 @@ Provision a local Docker container using Terraform.
 ## 📁 Deliverables
 
 - `main.tf` – Terraform code for provisioning
-- ✅ Screenshots for:
-  - `terraform init` ✅ (*screenshot attached for proof*)
-  - `terraform plan` ✅ (*screenshot attached for proof*)
-  - `terraform apply` ✅ (*screenshot attached for proof*)
-  - Docker container running (`docker ps`) ✅ (*screenshot attached for proof*)
-  - Access to `localhost:8080` ✅ (*screenshot attached for proof*)
-  - `terraform state` ✅ (*screenshot attached for proof*)
-  - `terraform destroy` ✅ (*screenshot attached for proof*)
+- ✅ Screenshots:
+  - `terraform init`  
+    ![terraform init](./assets/terraforminit.png)
+  - `terraform plan`  
+    ![terraform plan](./assets/terraformplan.png)
+  - `terraform apply`  
+    ![terraform apply](./assets/terraformapply.png)
+  - Docker container running (`docker ps`)  
+    ![docker ps](./assets/dockerps.png)
+  - Access to `localhost:8080`  
+    ![localhost access](./assets/localhost.png)
+  - `terraform state`  
+    ![terraform state](./assets/terraformdestroyed.png)
+  - `terraform destroy`  
+    ![docker running](./assets/docker.png)
 
 ---
 
@@ -34,4 +41,3 @@ Provision a local Docker container using Terraform.
 
 ```bash
 terraform init
-
